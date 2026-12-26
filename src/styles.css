@@ -7,7 +7,7 @@
   --theme-bg: #F7F4EB;
   --theme-surface: #EEEADD;
   --theme-card: #FFFEFA;
-  --theme-accent: #D5AA65;
+  --theme-accent: #e79c23;
   --theme-text: #263832;
   --theme-muted: #69776F;
   --theme-border: #E3DFD2;
@@ -24,11 +24,11 @@
   --serif: "Playfair Display", Georgia, serif;
 }
 
-:root[data-theme="ocean"] { --theme-primary: #123B5D; --theme-secondary: #2685A6; --theme-bg: #F6F8FA; --theme-surface: #EAF0F3; --theme-card: #FFFFFF; --theme-accent: #E6CDAA; --theme-text: #203845; --theme-muted: #687B88; --theme-border: #DCE4E8; --theme-footer: #123B5D; --theme-shadow: 0 8px 25px rgba(18, 59, 93, .08); }
-:root[data-theme="terracotta"] { --theme-primary: #A64B35; --theme-secondary: #69764A; --theme-bg: #FAF3E8; --theme-surface: #F0E8DA; --theme-card: #FFFAF1; --theme-accent: #E5A477; --theme-text: #42332D; --theme-muted: #81766C; --theme-border: #E8DCCE; --theme-footer: #693729; --theme-shadow: 0 8px 25px rgba(110, 68, 49, .09); }
+:root[data-theme="ocean"] { --theme-primary: #0b263c; --theme-secondary: #2685A6; --theme-bg: #F6F8FA; --theme-surface: #EAF0F3; --theme-card: #FFFFFF; --theme-accent: #35c7d7; --theme-text: #203845; --theme-muted: #687B88; --theme-border: #DCE4E8; --theme-footer: #123B5D; --theme-shadow: 0 8px 25px rgba(18, 59, 93, .08); }
+:root[data-theme="terracotta"] { --theme-primary: #3d1910; --theme-secondary: #69764A; --theme-bg: #FAF3E8; --theme-surface: #F0E8DA; --theme-card: #FFFAF1; --theme-accent: #d44f54; --theme-text: #42332D; --theme-muted: #81766C; --theme-border: #E8DCCE; --theme-footer: #693729; --theme-shadow: 0 8px 25px rgba(110, 68, 49, .09); }
 :root[data-theme="charcoal"] { --theme-primary: #20252B; --theme-secondary: #414B57; --theme-bg: #F7F7F5; --theme-surface: #EAEBEA; --theme-card: #FFFFFF; --theme-accent: #F28C38; --theme-text: #292F36; --theme-muted: #737B84; --theme-border: #DFE1E2; --theme-footer: #20252B; --theme-shadow: 0 8px 25px rgba(32, 37, 43, .09); }
-:root[data-theme="light"] { --theme-primary: #2563EB; --theme-secondary: #1D4ED8; --theme-bg: #F4F6FA; --theme-surface: #ECF0F7; --theme-card: #FFFFFF; --theme-accent: #14B8A6; --theme-text: #26364A; --theme-muted: #64748B; --theme-border: #E2E8F0; --theme-footer: #1E3A8A; --theme-shadow: 0 8px 25px rgba(37, 99, 235, .08); }
-:root[data-theme="midnight"] { color-scheme: dark; --theme-primary: #8B7CFF; --theme-secondary: #7565EA; --theme-bg: #171827; --theme-surface: #22243A; --theme-card: #22243A; --theme-accent: #C4B5FD; --theme-text: #F4F2FF; --theme-muted: #B7B3CE; --theme-border: #383A55; --theme-button-text: #FFFFFF; --theme-footer: #22243A; --theme-shadow: 0 8px 25px rgba(0, 0, 0, .3); }
+:root[data-theme="light"] { --theme-primary: #0b2135; --theme-secondary: #1D4ED8; --theme-bg: #F4F6FA; --theme-surface: #ECF0F7; --theme-card: #FFFFFF; --theme-accent: #00887b; --theme-text: #26364A; --theme-muted: #64748B; --theme-border: #E2E8F0; --theme-footer: #1E3A8A; --theme-shadow: 0 8px 25px rgba(37, 99, 235, .08); }
+:root[data-theme="midnight"] { color-scheme: dark; --theme-primary: #5d1981; --theme-secondary: #7565EA; --theme-bg: #171827; --theme-surface: #22243A; --theme-card: #22243A; --theme-accent: #C4B5FD; --theme-text: #F4F2FF; --theme-muted: #B7B3CE; --theme-border: #383A55; --theme-button-text: #FFFFFF; --theme-footer: #22243A; --theme-shadow: 0 8px 25px rgba(0, 0, 0, .3); }
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 86px; background: var(--theme-bg); }
